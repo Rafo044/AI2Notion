@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AITab Sync Settings</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            padding: 20px;
+            background: #0f172a;
+            color: white;
+            width: 400px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #1e293b;
+            background: #1e293b;
+            color: white;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #38bdf8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background: #0ea5e9;
+        }
+
+        .info {
+            font-size: 12px;
+            color: #64748b;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Notion Configuration</h2>
+    <div class="form-group">
+        <label for="notion-key">Notion Internal Integration Token</label>
+        <input type="password" id="notion-key" placeholder="secret_...">
+    </div>
+    <div class="form-group">
+        <label for="database-id">Database ID</label>
+        <input type="text" id="database-id" placeholder="Paste your database ID">
+    </div>
+    <button id="save-settings">Save Configuration</button>
+    <p class="info">Make sure your integration has access to the database.</p>
+    <script src="settings.js"></script>
+</body>
+
+</html>

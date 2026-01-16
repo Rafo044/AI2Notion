@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AI2Notion Pro</title>
+    <link rel="stylesheet" href="popup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="popup-wrapper">
+        <!-- Main View -->
+        <div id="main-view" class="view-container">
+            <header>
+                <div class="header-main">
+                    <img src="../assets/icon128.png" alt="AI2Notion Logo" class="app-logo">
+                    <div class="title-group">
+                        <h1 id="app-title">AI2Notion</h1>
+                        <span id="pro-badge" class="badge-pro hidden">PRO</span>
+                    </div>
+                </div>
+                <div id="system-badge" class="badge">Checking...</div>
+            </header>
+
+            <div class="content-body">
+                <div class="status-box">
+                    <span class="label">ACTIVE CHAT</span>
+                    <div id="site-name" class="value">None detected</div>
+                </div>
+
+                <div class="notion-connect-box">
+                    <button id="notion-oauth-btn" class="btn btn-primary">🔗 Connect to Notion</button>
+                    <div id="oauth-status" class="success-text hidden">✅ Connected</div>
+                </div>
+
+                <div id="sync-limit-container" class="limit-status">
+                    <div class="limit-bar">
+                        <div id="limit-progress" class="progress"></div>
+                    </div>
+                    <span id="limit-text">0 / 10 chats synced</span>
+                </div>
+
+                <div class="actions">
+                    <button id="sync-notion" class="btn btn-primary">Sync to Notion</button>
+                    <button id="upgrade-pro" class="btn btn-upgrade hidden">Upgrade to PRO ($3)</button>
+                    <button id="export-md" class="btn btn-outline">Export as Markdown</button>
+                </div>
+            </div>
+
+            <footer>
+                <button id="open-settings" class="btn-text">⚙️ Settings</button>
+            </footer>
+        </div>
+
+
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script type="module" src="popup.js"></script>
+</body>
+
+</html>

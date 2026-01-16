@@ -1,0 +1,2 @@
+GUMROAD_PUBLIC_LICANCE_KEY=QvFAyvGZ0SP6i-rHtI4jBg==
+GUMROAD_PRODUCT_URL=https://alixanli.gumroad.com/l/ai2notionpro

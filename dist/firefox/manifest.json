@@ -1,0 +1,56 @@
+{
+    "manifest_version": 3,
+    "name": "AITab Sync",
+    "version": "1.0.0",
+    "description": "Sync AI chats to Notion and Export to Markdown",
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting",
+        "alarms",
+        "downloads"
+    ],
+    "host_permissions": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://www.perplexity.ai/*",
+        "https://api.notion.com/*",
+        "https://api.gumroad.com/*"
+    ],
+    "icons": {
+        "16": "src/assets/icon16.png",
+        "48": "src/assets/icon48.png",
+        "128": "src/assets/icon128.png"
+    },
+    "action": {
+        "default_popup": "src/popup/popup.html"
+    },
+    "background": {
+        "scripts": [
+            "src/background.js"
+        ],
+        "type": "module"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://chatgpt.com/*",
+                "https://chat.openai.com/*",
+                "https://claude.ai/*",
+                "https://gemini.google.com/*",
+                "https://www.perplexity.ai/*"
+            ],
+            "js": [
+                "src/content/index.js"
+            ]
+        }
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "aitab-sync@rafael.dev",
+            "strict_min_version": "109.0"
+        }
+    }
+}
